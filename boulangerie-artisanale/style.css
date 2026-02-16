@@ -1,0 +1,126 @@
+/*
+Theme Name: Boulangerie Artisanale
+Theme URI: https://boulangerie-dupont.fr
+Author: Studio Web
+Author URI: https://boulangerie-dupont.fr
+Description: Theme FSE sur mesure pour la Boulangerie Dupont. Design chaleureux, artisanal et performant.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: boulangerie-artisanale
+Tags: full-site-editing, block-patterns, wide-blocks, one-column
+*/
+
+/* ===== STYLES PERSONNALISES ===== */
+
+html {
+	scroll-behavior: smooth;
+}
+
+/* Transitions boutons */
+.wp-element-button,
+.wp-block-button__link {
+	transition: background-color 0.3s ease, color 0.3s ease, transform 0.15s ease;
+}
+.wp-element-button:hover,
+.wp-block-button__link:hover {
+	transform: translateY(-1px);
+}
+
+/* Cartes produits */
+.ba-product-card {
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	overflow: hidden;
+}
+.ba-product-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 24px rgba(60, 36, 21, 0.12);
+}
+
+/* Cartes avis */
+.ba-testimonial {
+	position: relative;
+}
+.ba-testimonial::before {
+	content: "\201C";
+	position: absolute;
+	top: -10px;
+	left: 10px;
+	font-size: 4rem;
+	color: var(--wp--preset--color--accent);
+	opacity: 0.3;
+	font-family: Georgia, serif;
+	line-height: 1;
+}
+
+/* Etoiles notation */
+.ba-stars {
+	color: var(--wp--preset--color--accent);
+	letter-spacing: 2px;
+}
+
+/* Galerie hover */
+.wp-block-image figure img,
+.wp-block-gallery .wp-block-image img {
+	transition: transform 0.3s ease;
+}
+.wp-block-image figure:hover img,
+.wp-block-gallery .wp-block-image:hover img {
+	transform: scale(1.03);
+}
+
+/* Separateur */
+.wp-block-separator.is-style-wide {
+	border-color: var(--wp--preset--color--accent);
+	opacity: 0.3;
+}
+
+/* === Sections sombres : forcer les couleurs de texte === */
+
+/* Headings dans les cover blocks (hero) */
+.wp-block-cover .wp-block-cover__inner-container .wp-block-heading {
+	color: inherit !important;
+}
+
+/* Headings dans les groupes avec fond sombre et texte explicite */
+.wp-block-group.has-text-color.has-background .wp-block-heading {
+	color: inherit !important;
+}
+
+/* Paragraphes dans les groupes avec couleur de texte explicite */
+.wp-block-group.has-text-color.has-background p {
+	color: inherit;
+}
+
+/* Paragraphes avec leur propre couleur dans sections sombres */
+.wp-block-group.has-text-color.has-background p.has-text-color {
+	color: inherit;
+}
+
+/* Legendes galerie lisibles */
+.wp-block-gallery .wp-element-caption,
+.wp-block-gallery figcaption {
+	color: #ffffff !important;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+	font-size: 0.9rem;
+}
+
+/* Liens footer sans soulignement excessif */
+footer a,
+footer .wp-block-group a {
+	text-decoration: none;
+}
+footer a:hover,
+footer .wp-block-group a:hover {
+	text-decoration: underline;
+}
+
+/* Masquer sur mobile */
+@media (max-width: 600px) {
+	.hide-on-mobile {
+		display: none !important;
+	}
+}

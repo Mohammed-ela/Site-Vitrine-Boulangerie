@@ -1,0 +1,36 @@
+# docker-compose.yml - WordPress local pour Boulangerie Dupont
+# Usage : docker compose up -d
+# Acces : http://localhost:8080
+# Admin : http://localhost:8080/wp-admin
+
+services:
+  wordpress:
+    image: wordpress:latest
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp_user
+      WORDPRESS_DB_PASSWORD: wp_pass_2024
+      WORDPRESS_DB_NAME: boulangerie
+    volumes:
+      - wordpress_data:/var/www/html
+      - ./boulangerie-artisanale:/var/www/html/wp-content/themes/boulangerie-artisanale
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: boulangerie
+      MYSQL_USER: wp_user
+      MYSQL_PASSWORD: wp_pass_2024
+      MYSQL_ROOT_PASSWORD: root_pass_2024
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  wordpress_data:
+  db_data:

@@ -1,0 +1,30 @@
+# WordPress uploads & data
+wordpress_data/
+db_data/
+
+# Static export (regenerable)
+static-site/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Claude
+.claude/
+
+# Netlify
+.netlify/
+
+# Environment
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Screens (assets locaux)
+screens/

@@ -1,0 +1,172 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"defaultDuotone": false,
+			"defaultGradients": false,
+			"defaultPalette": false,
+			"palette": [
+				{ "slug": "primary", "color": "#3C2415", "name": "Marron fonce" },
+				{ "slug": "secondary", "color": "#6B4226", "name": "Marron" },
+				{ "slug": "accent", "color": "#C8A96E", "name": "Dore" },
+				{ "slug": "accent-light", "color": "#D4B896", "name": "Dore clair" },
+				{ "slug": "background", "color": "#FAF7F4", "name": "Fond beige" },
+				{ "slug": "surface", "color": "#F0EAE2", "name": "Surface beige" },
+				{ "slug": "white", "color": "#FFFFFF", "name": "Blanc" },
+				{ "slug": "body-text", "color": "#3C2415", "name": "Texte" },
+				{ "slug": "body-text-light", "color": "#7A6455", "name": "Texte clair" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{
+					"fontFamily": "'Playfair Display', Georgia, 'Times New Roman', serif",
+					"name": "Playfair Display",
+					"slug": "heading"
+				},
+				{
+					"fontFamily": "'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+					"name": "Lato",
+					"slug": "body"
+				}
+			],
+			"fontSizes": [
+				{ "slug": "small", "size": "0.875rem", "name": "Petit" },
+				{ "slug": "medium", "size": "1rem", "name": "Normal" },
+				{ "slug": "large", "size": "1.25rem", "name": "Grand" },
+				{ "slug": "x-large", "size": "1.75rem", "name": "Tres grand" },
+				{ "slug": "xx-large", "size": "2.5rem", "name": "Enorme" }
+			]
+		},
+		"spacing": {
+			"units": ["px", "em", "rem", "%", "vw", "vh"],
+			"spacingSizes": [
+				{ "slug": "10", "size": "0.5rem", "name": "XS" },
+				{ "slug": "20", "size": "1rem", "name": "S" },
+				{ "slug": "30", "size": "1.5rem", "name": "M" },
+				{ "slug": "40", "size": "2.5rem", "name": "L" },
+				{ "slug": "50", "size": "4rem", "name": "XL" },
+				{ "slug": "60", "size": "6rem", "name": "XXL" }
+			]
+		},
+		"layout": {
+			"contentSize": "800px",
+			"wideSize": "1200px"
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--background)",
+			"text": "var(--wp--preset--color--body-text)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--body)",
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"lineHeight": "1.7"
+		},
+		"spacing": {
+			"padding": {
+				"left": "var(--wp--preset--spacing--30)",
+				"right": "var(--wp--preset--spacing--30)"
+			}
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"fontWeight": "700",
+					"lineHeight": "1.2"
+				},
+				"color": {
+					"text": "var(--wp--preset--color--primary)"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "clamp(2rem, 4vw, 3.5rem)"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "clamp(1.5rem, 3vw, 2.25rem)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "clamp(1.15rem, 2vw, 1.5rem)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--secondary)"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--accent)"
+					}
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "4px"
+				},
+				"color": {
+					"background": "var(--wp--preset--color--accent)",
+					"text": "var(--wp--preset--color--white)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--body)",
+					"fontWeight": "600",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"letterSpacing": "0.02em"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.7em",
+						"bottom": "0.7em",
+						"left": "1.5em",
+						"right": "1.5em"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--secondary)"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)"
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"fontWeight": "700"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--primary)"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--accent)"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "En-tete", "area": "header" },
+		{ "name": "footer", "title": "Pied de page", "area": "footer" }
+	]
+}
